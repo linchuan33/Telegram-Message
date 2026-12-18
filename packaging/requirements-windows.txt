@@ -1,0 +1,8 @@
+# Windows x64 / CPython 3.12 release environment
+PySide6-Essentials==6.10.3
+Telethon==1.46.0
+python-socks[asyncio]==3.2.2
+qasync==0.29.1
+PyInstaller==6.22.3
+pytest==8.4.2
+pytest-asyncio==1.2.0
