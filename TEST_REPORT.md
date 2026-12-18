@@ -45,3 +45,13 @@
 ## Windows 安装版工程追加验证
 
 新增安装版用户数据路径、环境变量覆盖、源码数据兼容三项测试，总计 29 项。macOS 上六页面真实 Qt 初始化和 `run.py --smoke-test` 启动退出检查通过。Windows PyInstaller 配置、Inno Setup 配置、Windows 安装/运行/卸载验证脚本与 Actions 工作流已添加；Windows 构建和安装检查尚未执行，不能据此宣称 Windows 安装包可用。
+
+## 2026-12-18 Windows 实际构建与安装验证
+
+已完成此前待验收的 Windows 构建部分。运行地址：https://github.com/linchuan33/Telegram-Message/actions/runs/50254780633
+
+Windows runner（windows-2022）、CPython 3.12.10 x64：29 项测试全部通过（30.84 秒）。PyInstaller 生成程序启动成功；Inno Setup 编译安装器成功；自动静默安装、安装后程序启动并初始化六页面、SQLite 和中文数据路径、自动卸载检查全部通过。安装包已下载至本地 release 目录，校验 SHA256 与 CI 输出一致，确认文件包含 Windows PE 头。
+
+发布文件：TelegramRotator-Setup-1.0.0-win64.exe。SHA256：5b84b6eccfa98bb93bd4f42ec858104009f638036dbc0a8955e1379297299aa6。
+
+这些是 Windows CI 上的自动化与 Qt 离屏启动验证，不替代真实账号收发、实体 Windows 10/11 手动界面验收和实际 24 小时挂机。

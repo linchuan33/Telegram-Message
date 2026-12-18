@@ -7,7 +7,9 @@
 macOS：双击 `启动.command`（首次需已安装 Python 3.9+，并联网下载依赖）。
 Windows 10/11 x64：安装 Python 3.10+ 后双击 `启动.bat`。开发源码首次启动需要安装依赖；Windows 打包后可解压直接运行。
 
-当前环境为 macOS，不能在这里产出或验证 Windows exe。Windows 上双击 `打包Windows.bat`，交付整个 `dist/TelegramRotator/` 文件夹。不要只复制 exe。
+Windows 安装版已通过 GitHub Actions Windows 构建及安装/启动/卸载验证。下载入口：
+https://github.com/linchuan33/Telegram-Message/actions/runs/50254780633/artifacts/17208482119
+解压下载文件，双击 `TelegramRotator-Setup-1.0.0-win64.exe` 安装。最终用户无需 Python 或其他依赖。
 
 ## 使用
 
@@ -38,7 +40,7 @@ FloodWait 全局等待 N + 10–30 秒，一小时内三次暂停；禁言群自
 .venv/bin/python -m pytest -q
 ```
 
-测试用模拟传输，不连接 Telegram、不发送真实消息。覆盖串行、词库、冷却持久化、慢速、限流、认证异常、受限群、断网、每日上限、时段、缺图、急停和虚拟 24 小时调度。真实账号和 Windows、实际 24 小时运行需另行验收。
+测试用模拟传输，不连接 Telegram、不发送真实消息。覆盖串行、词库、冷却持久化、慢速、限流、认证异常、受限群、断网、每日上限、时段、缺图、急停和虚拟 24 小时调度。Windows 自动化验证已通过；真实账号收发和实际 24 小时运行需另行验收。
 
 ## Windows 双击安装版
 

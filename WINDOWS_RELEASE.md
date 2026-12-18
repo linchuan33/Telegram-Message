@@ -4,7 +4,15 @@
 
 ## 当前状态
 
-安装版工程已完成，本机 macOS 自动化测试通过。此目录目前没有已生成的 Windows 安装包。必须在 Windows 完成以下构建和安装测试后才能交付 exe。
+1.0.0 Windows 安装包已生成并验证。GitHub Windows runner 上 29 项测试通过，冻结程序启动、安装后六页面启动、SQLite 和中文数据路径、卸载检查通过。
+
+下载入口：https://github.com/linchuan33/Telegram-Message/actions/runs/50254780633/artifacts/17208482119
+
+下载 ZIP 解压后，将 `TelegramRotator-Setup-1.0.0-win64.exe` 发给最终用户即可。GitHub Artifact 到期时间为 2027-03-18，请下载保存。
+
+SHA256：`5b84b6eccfa98bb93bd4f42ec858104009f638036dbc0a8955e1379297299aa6`。
+
+验证对应提交：`73feae1b078bcd222432f1956b1ecbed1cb067e1`。安装及启动为 CI 自动化测试，尚未进行实体 Windows 10/11 设备人工操作验收。
 
 ## 构建方式 A Windows 构建电脑
 
